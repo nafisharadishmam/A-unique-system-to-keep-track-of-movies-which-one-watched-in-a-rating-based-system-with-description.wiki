@@ -1,7 +1,6 @@
 ![](https://github.com/nafisharadishmam/A-unique-system-to-keep-track-of-movies-which-one-watched-in-a-rating-based-system-with-description/blob/Branch-of-wiki/1.png)
 ![](https://github.com/nafisharadishmam/A-unique-system-to-keep-track-of-movies-which-one-watched-in-a-rating-based-system-with-description/blob/Branch-of-wiki/2.png)
 ![](https://github.com/nafisharadishmam/A-unique-system-to-keep-track-of-movies-which-one-watched-in-a-rating-based-system-with-description/blob/Branch-of-wiki/3.png)
-![](https://github.com/nafisharadishmam/A-unique-system-to-keep-track-of-movies-which-one-watched-in-a-rating-based-system-with-description/blob/Branch-of-wiki/4.png)
 ![](https://github.com/nafisharadishmam/A-unique-system-to-keep-track-of-movies-which-one-watched-in-a-rating-based-system-with-description/blob/Branch-of-wiki/5.png)
 ![](https://github.com/nafisharadishmam/A-unique-system-to-keep-track-of-movies-which-one-watched-in-a-rating-based-system-with-description/blob/Branch-of-wiki/6.png)
 ![](https://github.com/nafisharadishmam/A-unique-system-to-keep-track-of-movies-which-one-watched-in-a-rating-based-system-with-description/blob/Branch-of-wiki/7.png)
