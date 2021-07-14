@@ -7,3 +7,27 @@ Coding Standards cover such areas as: <br />
 **White space:** Though it can be argued to be less critical than the other items listed here, a consistent usage of white space as indentation and blank lines also improves readability. <br />
 
 In some cases, decisions will be arbitrary (like how much to indent). Each item in the standard should support one or more goals, improved communication being one of the most critical goals. Once the team agrees on a standard, all members of the teams are expected to follow it. With time, the team will use and modify the standard to develop a style that is well adapted to the environment. <br />
+
+CSS sample:<br />
+:root {<br />
+    --red: rgb(229,9,20);<br />
+    --white: rgb(255, 255, 255);<br />
+    --black: rgb(0, 0, 0);<br />
+}<br />
+
+* {<br />
+    margin: 0;<br />
+    padding: 0;<br />
+    font-family: 'Roboto', sans-serif;<br />
+}<br />
+
+/*Background image*/<br />
+body {<br />
+    position: absolute;<br />
+    background: url('images/coding.jpg');<br />
+    background-size: cover;<br />
+    background-position: center center;<br />
+    background-repeat: no-repeat;<br />
+    background-attachment: fixed;<br />
+    overflow-y: hidden;<br />
+}<br />
