@@ -8,7 +8,7 @@ Coding Standards cover such areas as: <br />
 
 In some cases, decisions will be arbitrary (like how much to indent). Each item in the standard should support one or more goals, improved communication being one of the most critical goals. Once the team agrees on a standard, all members of the teams are expected to follow it. With time, the team will use and modify the standard to develop a style that is well adapted to the environment. <br />
 
-CSS sample:<br />
+**CSS sample:**<br />
 :root {<br />
     --red: rgb(229,9,20);<br />
     --white: rgb(255, 255, 255);<br />
@@ -31,3 +31,28 @@ body {<br />
     background-attachment: fixed;<br />
     overflow-y: hidden;<br />
 }<br />
+
+
+**JS sample:**<br />
+
+const navigationBar = document.querySelectorAll('[data-nav-list]');<br />
+const addMovieButton = document.querySelector('.movie-list__add-movie');<br />
+const movieModal = document.querySelector('.movie__modal-box');<br />
+const closeMovieModal = document.querySelector('.close');<br />
+//Adding movie into the list<br />
+const addMovieToList = document.querySelector('#add-movie');<br />
+const movieList = document.querySelector('.movie-system__movie-list');<br />
+const selectGenre = document.querySelector('#movie-genre');<br />
+const genreLogo = document.querySelector('.add-movie__genre-image');<br />
+//Removing the empty message display<br />
+const emptyMessage = document.querySelector('.movie-list__empty-item');<br />
+
+//Add movie into the list<br />
+const addMovie = () => {<br />
+    //Create a new item<br />
+    const newMovieItem = document.createElement('div');<br />
+    newMovieItem.className = 'movie-list__movie-item';<br />
+
+    //Place of movie description container<br />
+    const newMovieDescriptionContainer = document.createElement('div');<br />
+    newMovieDescriptionContainer.className = 'movie-description';<br />
