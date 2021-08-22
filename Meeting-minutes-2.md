@@ -1,0 +1,2 @@
+![](https://github.com/nafisharadishmam/A-unique-system-to-keep-track-of-movies-which-one-watched-in-a-rating-based-system-with-description/blob/Branch-of-wiki/meeting%20minutes%202%20part%201.PNG)
+![](https://github.com/nafisharadishmam/A-unique-system-to-keep-track-of-movies-which-one-watched-in-a-rating-based-system-with-description/blob/Branch-of-wiki/meeting%20minutes%202%20part%202.PNG)
