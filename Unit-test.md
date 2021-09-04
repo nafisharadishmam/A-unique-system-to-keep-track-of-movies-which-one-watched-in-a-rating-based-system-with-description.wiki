@@ -21,7 +21,7 @@ This example is overly simple, but it gives you an idea of what I mean by small.
 
 Test Driven Development, or TDD, is a code design technique where the programmer writes a test before any production code, and then writes the code that will make that test pass. The idea is that with a tiny bit of assurance from that initial test, the programmer can feel free to refactor and refactor some more to get the cleanest code they know how to write. The idea is simple, but like most simple things, the execution is hard. TDD requires a completely different mind set from what most people are used to and the tenacity to deal with a learning curve that may slow one down at first. <br/>
 
-**few of our Unit test results:** <br/>
+**Few Of Our Unit Test Results:** <br/>
 
 ![](https://github.com/nafisharadishmam/A-unique-system-to-keep-track-of-movies-which-one-watched-in-a-rating-based-system-with-description/blob/Ishmam's-part-of-codes/Unit%20test1f.png) <br/>
 
